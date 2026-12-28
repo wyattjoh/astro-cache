@@ -12,7 +12,7 @@ bun add @wyattjoh/astro-cache
 pnpm add @wyattjoh/astro-cache
 ```
 
-Requires `astro` ^5.0.0 as a peer dependency.
+Requires `astro` ^6.3.1 or ^7.0.0 as a peer dependency.
 
 ## Setup
 
