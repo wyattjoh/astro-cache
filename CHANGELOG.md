@@ -1,5 +1,12 @@
 ## [2.1.2](https://github.com/wyattjoh/astro-cache/compare/v2.1.1...v2.1.2) (2026-02-02)
 
+## [3.1.0](https://github.com/wyattjoh/astro-cache/compare/astro-cache-v3.0.0...astro-cache-v3.1.0) (2026-12-28)
+
+
+### Features
+
+* support Astro 7 ([852692f](https://github.com/wyattjoh/astro-cache/commit/852692fcbb62c1cc393dc6c78c100cadc84f4ac7))
+
 ## [3.0.0](https://github.com/wyattjoh/astro-cache/compare/astro-cache-v2.1.2...astro-cache-v3.0.0) (2026-05-12)
 
 
